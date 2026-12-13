@@ -34,8 +34,8 @@ DB_URL = need('DB_URL')
 ADMINS = [int(x) for x in re.split(r"[,\s]+", need('ADMINS')) if x]   # multiple admins: "123 456"
 PORT = int(env.get('PORT', 8080))
 
-UPDATES_URL = env.get('UPDATES_URL', 'https://t.me/TeamNawaab')
-SUPPORT_URL = env.get('SUPPORT_URL', 'https://t.me/NawaabContactBot')
+UPDATES_URL = env.get('UPDATES_URL', 'https://t.me/+TeAh2lN9vGgwYmRl')
+SUPPORT_URL = env.get('SUPPORT_URL', 'https://t.me/YOUR_SELLER_9')
 BROADCAST_CONCURRENCY = int(env.get('BROADCAST_CONCURRENCY', 20))
 
 START_TEXT = (
@@ -167,8 +167,8 @@ async def chat_details(c, chat):
         pass
     if chat.username:
         lines.append(f"• Link: https://t.me/{chat.username}")
-    lines.append("\n🤖 I accept join requests instantly and welcome new members. "
-                 "Want the same in your channel/group? Add me as admin!")
+    lines.append("\n JOIN BACKUP CHANNEL "
+                 "https://t.me/+TeAh2lN9vGgwYmRl")
     return "\n".join(lines)
 
 
